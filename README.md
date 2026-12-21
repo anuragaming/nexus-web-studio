@@ -6,6 +6,10 @@ Everything is stored in your browser's `localStorage`; nothing is uploaded anywh
 
 **Live app:** <https://anuragaming.github.io/nexus-web-studio/> — works in any modern browser, no install required.
 
+![NEXUS Web Studio dashboard](docs/screenshot-dashboard.png)
+
+![NEXUS Web Studio editor with live canvas, block library and inspector](docs/screenshot-studio.png)
+
 ## Highlights
 
 - **Visual studio** — live responsive canvas (desktop 1280px, tablet 834px, mobile 390px), block selection from the canvas, and double-click inline text editing.
