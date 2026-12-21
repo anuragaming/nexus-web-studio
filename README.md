@@ -4,6 +4,8 @@
 
 Everything is stored in your browser's `localStorage`; nothing is uploaded anywhere. Built with React 19, TypeScript, Vite and a small handcrafted CSS design system. Open-source and free to use.
 
+**Live app:** <https://anuragaming.github.io/nexus-web-studio/> — works in any modern browser, no install required.
+
 ## Highlights
 
 - **Visual studio** — live responsive canvas (desktop 1280px, tablet 834px, mobile 390px), block selection from the canvas, and double-click inline text editing.
